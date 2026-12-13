@@ -1,0 +1,5 @@
+menu "Firefly Linux"
+
+source "$BR2_EXTERNAL_FIREFLY_PATH/package/Config.in"
+
+endmenu

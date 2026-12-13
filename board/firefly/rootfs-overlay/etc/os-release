@@ -1,0 +1,7 @@
+NAME="Firefly Linux"
+PRETTY_NAME="Firefly Linux"
+ID=firefly
+VERSION="0.1"
+VERSION_ID="0.1"
+VERSION_CODENAME="initial"
+BUILD_ID="development"
